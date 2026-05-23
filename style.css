@@ -1,0 +1,86 @@
+/* BODY */
+body {
+  margin: 0;
+  padding: 0;
+
+  font-family: Arial, sans-serif;
+
+  background-color: rgb(219, 210, 210);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 100vh;
+}
+
+/* MAIN BOX */
+.header {
+  width: 90%;
+  max-width: 1500px;
+
+  height: 600px;
+
+  border: 4px solid white;
+
+  padding: 40px;
+
+  background-image: url("https://img.freepik.com/premium-vector/modern-simple-geometric-flat-background_327835-3266.jpg?semt=ais_hybrid&w=740&q=80");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  box-sizing: border-box;
+}
+
+/* TITLE */
+.title {
+  color: white;
+
+  font-size: 100px;
+  font-weight: bold;
+
+  margin-left: 40px;
+  margin-top: 10px;
+}
+
+/* PROFILE SECTION */
+.profile-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+
+  margin-top: 40px;
+  padding: 0 40px;
+}
+
+/* IMAGE BOX */
+.profile-box {
+  width: 300px;
+  height: 300px;
+
+  border: 4px solid white;
+
+  overflow: hidden;
+
+  background-color: white;
+}
+
+/* IMAGE */
+.profile-box img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+}
+
+/* NAME */
+.name {
+  color: white;
+
+  font-size: 70px;
+  font-weight: bold;
+
+  margin-bottom: 20px;
+}
